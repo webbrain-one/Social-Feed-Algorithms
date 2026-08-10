@@ -1,3 +1,5 @@
+
+
 # social feed algorithms
 
 Ideas, discussions and prototypes for social feed algorithms that give the users what they are interested in but also sparks new ideas. 
@@ -117,3 +119,12 @@ however instead of deleting fakenews we could take the approach to clearly flag 
 
 ## Topic
 
+## Prototype
+
+The `draft/ui` folder contains a Sapper frontend prototype. To run it locally:
+
+```bash
+cd draft/ui
+npm install
+npm run dev
+```
